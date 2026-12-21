@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "name": "Liturgical Calendar",
+  "description": "Daily Roman Catholic liturgical observances for the United States.",
+  "appearance": {
+    "theme_color": "#8870BF",
+    "icon": {"src": "../icons/calendar.svg", "type": "monochrome"}
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-release="@@VERSION@@">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Offline Catholic liturgical calendar for the US.">
+  <meta name="theme-color" content="#000000">
+  <title>Liturgical Calendar</title>
+  <link rel="icon" href="@@ICON@@" type="image/svg+xml">
+  <style>@@CSS@@</style>
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="header">
+      <div class="heading-group">
+        <h1 id="view-title">Today</h1>
+        <p id="subtitle" class="subtitle">Liturgical calendar · US</p>
+      </div>
+      <span id="offline-status" class="offline-status" role="status"></span>
+    </header>
+    <main id="content" class="content" aria-labelledby="view-title" aria-busy="true" tabindex="0">
+      <p class="message">Loading calendar…</p>
+    </main>
+    <footer>
+      <p class="hint" id="hint" aria-hidden="true">← → Select view · Enter</p>
+      <nav class="navigation" aria-label="Calendar views">
+        <button type="button" data-screen="today" aria-pressed="true" class="nav-button">Today</button>
+        <button type="button" data-screen="upcoming" aria-pressed="false" class="nav-button">Upcoming</button>
+        <button type="button" data-screen="week" aria-pressed="false" class="nav-button">This week</button>
+      </nav>
+    </footer>
+  </div>
+  <script type="application/json" id="calendar-release">@@RELEASE@@</script>
+  <script type="module">@@BOOT@@</script>
+  <noscript>This liturgical calendar requires JavaScript.</noscript>
+</body>
+</html>

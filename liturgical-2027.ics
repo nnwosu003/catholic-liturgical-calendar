@@ -1,0 +1,1000 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Catholic Liturgical Calendar//US Latin Rite 1.0//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Catholic Liturgical Calendar — US 2027
+BEGIN:VEVENT
+UID:liturgical-us-20270101-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Mary\, the Holy Mother of God — Mass obligation
+DESCRIPTION:Solemnity · Christmas · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: Mary\, the Holy Mother of God. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270103-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:The Epiphany of the Lord — Mass obligation
+DESCRIPTION:Solemnity · Christmas · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: The Epiphany of the Lord. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270110-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:The Baptism of the Lord — Mass obligation
+DESCRIPTION:Feast · Christmas · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: The Baptism of the Lord. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270111-season@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Begins: Ordinary Time
+DESCRIPTION:First civil date assigned to this liturgical season.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270117-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:2nd Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 2nd Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270124-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:3rd Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 3rd Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270131-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:4th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 4th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270207-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:5th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 5th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270210-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Ash Wednesday — Fast and abstain from meat
+DESCRIPTION:Weekday · Lent · Violet\nFast and abstain from meat\nDay of p
+ enance.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: Ash Wednesday. Fast and abstain from meat.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270210-season@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Begins: Lent
+DESCRIPTION:First civil date assigned to this liturgical season.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270214-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:1st Sunday of Lent — Mass obligation
+DESCRIPTION:Weekday · Lent · Violet\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 1st Sunday of Lent. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270221-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:2nd Sunday of Lent — Mass obligation
+DESCRIPTION:Weekday · Lent · Violet\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 2nd Sunday of Lent. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270228-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:3rd Sunday of Lent — Mass obligation
+DESCRIPTION:Weekday · Lent · Violet\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 3rd Sunday of Lent. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270307-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:4th Sunday of Lent — Mass obligation
+DESCRIPTION:Weekday · Lent · Rose\nMass obligation\nLaetare Sunday\; viol
+ et also permitted.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 4th Sunday of Lent. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270314-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:5th Sunday of Lent — Mass obligation
+DESCRIPTION:Weekday · Lent · Violet\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 5th Sunday of Lent. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270319-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Saint Joseph\, Spouse of the Blessed Virgin Mary
+DESCRIPTION:Solemnity · Lent · White\nSolemnity: Friday abstinence not re
+ quired.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270321-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Palm Sunday of the Passion of the Lord — Mass obligation
+DESCRIPTION:Weekday · Lent · Red\nMass obligation\nHoly Week begins.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: Palm Sunday of the Passion of the Lord. Mass obligati
+ on.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270325-season@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Begins: Paschal Triduum
+DESCRIPTION:Begins with the evening Mass of the Lord’s Supper.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270326-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday — Passion of the Lord — Fast and abstain from meat
+DESCRIPTION:Weekday · Paschal Triduum · Red\nFast and abstain from meat\n
+ No Mass is celebrated today.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: Good Friday — Passion of the Lord. Fast and abstain
+  from meat.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270328-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter Sunday — Resurrection of the Lord — Mass obligation
+DESCRIPTION:Solemnity · Easter · White\nMass obligation\nEaster begins at
+  the Vigil.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: Easter Sunday — Resurrection of the Lord. Mass obli
+ gation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270328-season@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Begins: Easter
+DESCRIPTION:Liturgically begins at the Easter Vigil the previous evening.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270329-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Monday within the Octave of Easter
+DESCRIPTION:Solemnity · Easter · White\nEaster octave\; celebrated as a s
+ olemnity.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270330-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Tuesday within the Octave of Easter
+DESCRIPTION:Solemnity · Easter · White\nEaster octave\; celebrated as a s
+ olemnity.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270331-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Wednesday within the Octave of Easter
+DESCRIPTION:Solemnity · Easter · White\nEaster octave\; celebrated as a s
+ olemnity.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270401-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Thursday within the Octave of Easter
+DESCRIPTION:Solemnity · Easter · White\nEaster octave\; celebrated as a s
+ olemnity.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270402-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Friday within the Octave of Easter
+DESCRIPTION:Solemnity · Easter · White\nEaster octave\; celebrated as a s
+ olemnity.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270403-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Saturday within the Octave of Easter
+DESCRIPTION:Solemnity · Easter · White\nEaster octave\; celebrated as a s
+ olemnity.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270404-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Second Sunday of Easter — Divine Mercy — Mass obligation
+DESCRIPTION:Solemnity · Easter · White\nMass obligation\nEaster octave cl
+ oses.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: Second Sunday of Easter — Divine Mercy. Mass obliga
+ tion.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270405-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:The Annunciation of the Lord
+DESCRIPTION:Solemnity · Easter · White\nTransferred from 03/25.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270411-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:3rd Sunday of Easter — Mass obligation
+DESCRIPTION:Weekday · Easter · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 3rd Sunday of Easter. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270418-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:4th Sunday of Easter — Mass obligation
+DESCRIPTION:Weekday · Easter · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 4th Sunday of Easter. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270425-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:5th Sunday of Easter — Mass obligation
+DESCRIPTION:Weekday · Easter · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 5th Sunday of Easter. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270502-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:6th Sunday of Easter — Mass obligation
+DESCRIPTION:Weekday · Easter · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 6th Sunday of Easter. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270509-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:The Ascension of the Lord — Mass obligation
+DESCRIPTION:Solemnity · Easter · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: The Ascension of the Lord. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270516-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Pentecost Sunday — Mass obligation
+DESCRIPTION:Solemnity · Easter · Red\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: Pentecost Sunday. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270517-season@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Begins: Ordinary Time
+DESCRIPTION:First civil date assigned to this liturgical season.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270523-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:The Most Holy Trinity — Mass obligation
+DESCRIPTION:Solemnity · Ordinary Time · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: The Most Holy Trinity. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270530-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Corpus Christi — Body and Blood of Christ — Mass obligation
+DESCRIPTION:Solemnity · Ordinary Time · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: Corpus Christi — Body and Blood of Christ. Mass obl
+ igation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270604-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:The Most Sacred Heart of Jesus
+DESCRIPTION:Solemnity · Ordinary Time · White
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270606-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:10th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 10th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270613-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:11th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 11th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270620-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:12th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 12th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270624-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:The Nativity of Saint John the Baptist
+DESCRIPTION:Solemnity · Ordinary Time · White
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270627-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:13th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 13th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270629-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Saints Peter and Paul\, Apostles
+DESCRIPTION:Solemnity · Ordinary Time · Red
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270704-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:14th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation\nUS Independ
+ ence Day
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 14th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270711-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:15th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 15th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270718-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:16th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 16th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270725-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:17th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 17th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270801-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:18th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 18th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270808-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:19th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 19th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270815-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:The Assumption of the Blessed Virgin Mary — Mass obligation
+DESCRIPTION:Solemnity · Ordinary Time · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: The Assumption of the Blessed Virgin Mary. Mass oblig
+ ation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270822-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:21st Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 21st Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270829-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:22nd Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 22nd Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270905-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:23rd Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 23rd Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270912-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:24th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 24th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270919-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:25th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 25th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20270926-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:26th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 26th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271003-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:27th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 27th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271010-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:28th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 28th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271017-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:29th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 29th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271024-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:30th Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 30th Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271031-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:31st Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 31st Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271101-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:All Saints
+DESCRIPTION:Solemnity · Ordinary Time · White\nMass obligation abrogated.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271107-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:32nd Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 32nd Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271114-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:33rd Sunday in Ordinary Time — Mass obligation
+DESCRIPTION:Weekday · Ordinary Time · Green\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 33rd Sunday in Ordinary Time. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271121-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Our Lord Jesus Christ\, King of the Universe — Mass obligation
+DESCRIPTION:Solemnity · Ordinary Time · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: Our Lord Jesus Christ\, King of the Universe. Mass ob
+ ligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271128-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:1st Sunday of Advent — Mass obligation
+DESCRIPTION:Weekday · Advent · Violet\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 1st Sunday of Advent. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271128-season@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Begins: Advent
+DESCRIPTION:First civil date assigned to this liturgical season. The liturg
+ ical celebration begins the previous evening.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271205-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:2nd Sunday of Advent — Mass obligation
+DESCRIPTION:Weekday · Advent · Violet\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 2nd Sunday of Advent. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271208-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:The Immaculate Conception — Mass obligation
+DESCRIPTION:Solemnity · Advent · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: The Immaculate Conception. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271212-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:3rd Sunday of Advent — Mass obligation
+DESCRIPTION:Weekday · Advent · Rose\nMass obligation\nGaudete Sunday\; vi
+ olet also permitted.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 3rd Sunday of Advent. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271219-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:4th Sunday of Advent — Mass obligation
+DESCRIPTION:Weekday · Advent · Violet\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: 4th Sunday of Advent. Mass obligation.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271225-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas — The Nativity of the Lord — Mass obligation
+DESCRIPTION:Solemnity · Christmas · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: Christmas — The Nativity of the Lord. Mass obligati
+ on.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271225-season@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Begins: Christmas
+DESCRIPTION:First civil date assigned to this liturgical season. The liturg
+ ical celebration begins the previous evening.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liturgical-us-20271226-observance@calendar.local
+DTSTAMP:20261221T051920Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:The Holy Family of Jesus\, Mary and Joseph — Mass obligation
+DESCRIPTION:Feast · Christmas · White\nMass obligation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:-PT6H
+DESCRIPTION:Tomorrow: The Holy Family of Jesus\, Mary and Joseph. Mass obli
+ gation.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

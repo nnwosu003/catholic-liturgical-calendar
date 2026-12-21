@@ -1,0 +1,46 @@
+import assert from 'node:assert/strict';
+import vm from 'node:vm';
+import {readFile} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import {join} from 'node:path';
+import {validatePacked,decodeDay,createCalendarStore} from '../runtime-data.js';
+import {createRepeatGate} from '../input.js';
+import {createHash} from 'node:crypto';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const read=p=>readFile(join(root,p),'utf8');
+const html=await read('index.html');
+const release=JSON.parse(html.match(/<script type="application\/json" id="calendar-release">([^<]+)<\/script>/)[1]);
+assert.equal(release.years.length,5);
+let count=0;
+for(const y of release.years){
+  const bytes=await read(release.data[y]);
+  assert.ok(release.data[y].includes(createHash('sha256').update(bytes).digest('hex').slice(0,16)));
+  const year=validatePacked(JSON.parse(bytes),y);
+  const canonical=JSON.parse(await read('data/'+y+'.json'));
+  for(const day of canonical){assert.deepEqual(decodeDay(year,day.date),day);count++;}
+  assert.throws(()=>decodeDay({...year,d:year.d.map((d,i)=>i===0?[0,0,0,0,6]:d)},y+'-01-01'));
+}
+console.log('PASS  All '+count+' packed dates exactly reproduce canonical data, including notes and duty flags');
+const chunks=html.match(/<script type="module">([\s\S]*?)<\/script>/g);
+assert.equal(chunks.length,1);
+new vm.Script(chunks[0].slice('<script type="module">'.length,-'</script>'.length));
+assert.ok(!html.includes('<script type="module" src='));
+assert.ok(!html.includes('rel="stylesheet"'));
+assert.ok(!html.includes('./data/index.json'));
+assert.ok(html.includes('import(release.lists)'));
+assert.ok(!/requestAnimationFrame\s*\(/.test(html));
+console.log('PASS  Inline shell, lazy list chunk, no continuous animation frame loop');
+let time=0,gate=createRepeatGate(()=>time);
+assert.ok(gate.allow(false));
+let accepted=1;
+for(time=1;time<=1000;time++)if(gate.allow(true))accepted++;
+assert.ok(accepted<=30, String(accepted));
+assert.ok(gate.allow(false));gate.reset();assert.ok(gate.allow(true));
+console.log('PASS  Continuous D-pad repeat capped at '+accepted+' updates/s; discrete presses immediate');
+let requests=0;
+const store=createCalendarStore(release,{fetcher:async path=>{requests++;return new Response(await read(path));}});
+const y=release.years[0];await Promise.all([store.getDay(y+'-01-01'),store.getDay(y+'-01-02')]);
+assert.equal(requests,1);await store.getDay(y+'-12-25');assert.equal(requests,1);
+assert.equal(await store.getDay((y-1)+'-12-31'),null);
+console.log('PASS  One deduplicated year fetch, O(1) day lookup, outside-window dates unavailable');
+console.log('4 runtime test groups passed.');

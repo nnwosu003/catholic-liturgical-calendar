@@ -1,0 +1,63 @@
+
+> catholic-liturgical-calendar-mrbd@1.1.0 test
+> node scripts/test-calendar.mjs
+
+PASS  2026 Easter April 5 and Ash Wednesday February 18
+PASS  2027 Easter March 28, Ash Wednesday February 10, Pentecost May 16
+PASS  First Sunday of Advent 2027 is November 28
+PASS  All 5 civil years are consecutive and have exactly one entry per day
+PASS  Christmas and every Sunday are obligatory in every generated year
+PASS  US Saturday/Monday abrogation: Jan 1, Aug 15, Nov 1
+PASS  Exact national holy-day set, including non-transferred Immaculate Conception
+PASS  2027 Lenten Fridays: abstinence except St Joseph; Good Friday fast + abstinence
+PASS  Only Ash Wednesday and Good Friday are fast + abstinence days
+PASS  Epiphany Sunday and Baptism on Monday when Epiphany Jan 7 or 8
+PASS  Ascension transfers correctly and Thursday config remains obligatory
+PASS  Immaculate Conception transferred from Sunday without obligation (2030)
+PASS  Annunciation transferred after Easter octave in 2027; Guadalupe omitted on Advent Sunday
+PASS  US proper calendar, Ordinary Time, and seasonal color precedence
+PASS  Local today does not use UTC dates; civil math is DST independent
+PASS  ICS: CRLF, 75 UTF-8 octets, unique UIDs, all-day dates, exact event and alarm coverage
+
+16 test groups passed. 1826 calendar dates verified.
+
+> catholic-liturgical-calendar-mrbd@1.1.0 test:runtime
+> node scripts/test-runtime.mjs
+
+PASS  All 1826 packed dates exactly reproduce canonical data, including notes and duty flags
+PASS  Inline shell, lazy list chunk, no continuous animation frame loop
+PASS  Continuous D-pad repeat capped at 30 updates/s; discrete presses immediate
+PASS  One deduplicated year fetch, O(1) day lookup, outside-window dates unavailable
+4 runtime test groups passed.
+
+> catholic-liturgical-calendar-mrbd@1.1.0 test:cache
+> node scripts/test-cache.mjs
+
+PASS  First install fetches only the inline shell; incomplete cache never reports ready
+PASS  Activation removes only obsolete app caches
+PASS  Deferred warmup serializes requests, deduplicates simultaneous jobs, never re-fetches seeded year
+PASS  Offline cold navigation, all five compact years, and lazy list module served from cache
+PASS  Only owned, same-origin GET requests are intercepted
+PASS  Interrupted warming preserves existing cache; retry fills only missing assets
+PASS  An evicted shell cannot poison an old release with newer HTML
+PASS  Failed shell install cleans only the incomplete release cache
+
+> catholic-liturgical-calendar-mrbd@1.1.0 test:http
+> node scripts/test-http.mjs
+
+PASS  Root URL works and serves actual Brotli-compressed HTML
+PASS  Hashed runtime uses immutable one-year HTTP cache; HTML uses no-cache
+MEASURED  Two critical response bodies: 11732 Brotli bytes; 37476 raw bytes (local server; excluding HTTP headers)
+
+> catholic-liturgical-calendar-mrbd@1.1.0 test:dom
+> node scripts/test-dom.mjs
+
+PASS  Today renders Ash Wednesday, local date, season, violet and fast/abstinence badge
+PASS  Directional focus, one Enter activation, next seven days, persisted view
+PASS  Week view has seven dates and highlights today
+PASS  Standard button click returns to Today
+PASS  Cached in-memory data remains usable when network fetch fails
+
+BROWSER BENCHMARK: attempted; Chromium executable unavailable in this environment.
+No post-upgrade browser startup, simulated jank, or physical glasses FPS result.
+See PERFORMANCE.md for instructions for the optional browser benchmark and real-device checks.

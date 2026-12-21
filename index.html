@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en" data-release="191b954bda50292a">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Offline Catholic liturgical calendar for the US.">
+  <meta name="theme-color" content="#000000">
+  <title>Liturgical Calendar</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Crect%20x%3D%227%22%20y%3D%2212%22%20width%3D%2250%22%20height%3D%2245%22%20rx%3D%228%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M18%207v10M46%207v10M7%2023h50M32%2030v19M24%2037h16%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A" type="image/svg+xml">
+  <style>:root {
+  color-scheme: dark;
+  font-family: "Noto Sans", system-ui, sans-serif;
+  font-size: clamp(16px, 4.35vmin, 26px);
+  color: #fff;
+  background: #000;
+  --muted: #cbd0d9;
+  --surface: #15171b;
+  --border: #41454f;
+  --focus: #f9e2a7;
+  --accent: #e4d8ff;
+}
+* { box-sizing: border-box; }
+/* MRBD is 30 Hz: all interactions are static, without transitions or spinning loaders. */
+*, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+html, body { margin: 0; width: 100%; height: 100%; background: #000; }
+body { display: grid; place-items: center; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.app {
+  width: min(100%, 760px);
+  height: 100%;
+  height: 100dvh;
+  padding: clamp(12px, 3.2vmin, 20px);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 0.5rem;
+  overflow: hidden;
+}
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.4rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.4rem;
+}
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 1.18rem; font-weight: 700; line-height: 1.15; }
+.subtitle { color: var(--muted); font-size: 0.73rem; margin-top: 0.16rem; }
+.offline-status { font-size: 0.6rem; line-height: 1.2; text-align: right; color: var(--muted); max-width: 36%; }
+.content { min-height: 0; overflow-y: auto; overflow-x: hidden; scrollbar-width: thin; scrollbar-color: #747984 transparent; padding: 0.1rem 0.12rem 0.25rem; }
+.content:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; border-radius: 0.25rem; }
+.today-card { display: grid; gap: 0.52rem; padding: 0.25rem 0 0; }
+.today-date { color: var(--accent); font-weight: 600; font-size: 0.98rem; }
+.celebration { font-size: clamp(1.28rem, 5.6vmin, 1.6rem); line-height: 1.13; font-weight: 700; overflow-wrap: anywhere; }
+.rank { color: var(--muted); font-size: 0.84rem; line-height: 1.2; }
+.details {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.52rem;
+  padding: 0.52rem 0.65rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+}
+.detail-label { font-size: 0.67rem; color: var(--muted); display: block; margin-bottom: 0.13rem; }
+.detail-value { font-size: 0.91rem; font-weight: 600; display: flex; align-items: center; gap: 0.3rem; }
+.swatch { flex: 0 0 auto; width: 0.78rem; height: 0.78rem; border: 2px solid #bdc3cf; border-radius: 50%; }
+.badges { display: grid; gap: 0.3rem; }
+.badge {
+  border: 1px solid;
+  border-radius: 0.34rem;
+  padding: 0.34rem 0.44rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.22;
+}
+.duty { color: #ffe5a5; background: #2c2210; border-color: #8b7136; }
+.penance { color: #ffcece; background: #351a20; border-color: #93636d; }
+.note { font-size: 0.72rem; line-height: 1.25; color: var(--muted); }
+.list { display: grid; gap: 0.25rem; list-style: none; padding: 0; margin: 0; }
+.day-row {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 0.4rem;
+  padding: 0.4rem 0.47rem;
+  background: var(--surface);
+  border: 1px solid #353943;
+  border-radius: 0.35rem;
+}
+.day-row.current { border-color: #a491d1; }
+.day-date { font-size: 0.77rem; color: var(--muted); font-weight: 600; line-height: 1.28; }
+.days-until { font-size: 0.63rem; color: var(--accent); display: block; }
+.day-name { font-size: 0.87rem; line-height: 1.18; font-weight: 650; overflow-wrap: anywhere; }
+.day-meta { display: flex; gap: 0.3rem; flex-wrap: wrap; align-items: baseline; margin-top: 0.16rem; color: var(--muted); font-size: 0.64rem; line-height: 1.22; }
+.mini-duty { color: #ffe5a5; font-weight: 700; }
+.mini-penance { color: #ffcece; font-weight: 700; }
+.message { font-size: 0.9rem; line-height: 1.4; color: var(--muted); padding: 0.4rem 0; }
+.retry { display: inline-block; border: 1px solid var(--border); border-radius: 0.35rem; background: var(--surface); padding: 0.4rem 0.8rem; margin-top: 0.4rem; }
+footer { min-width: 0; }
+.hint { text-align: center; color: var(--muted); font-size: 0.65rem; margin: 0 0 0.35rem; }
+.navigation { display: grid; grid-template-columns: 1fr 1.15fr 1.15fr; gap: 0.35rem; }
+.nav-button { padding: 0.55rem 0.1rem; min-height: 2.2rem; font-weight: 650; font-size: 0.8rem; white-space: nowrap; background: #15171b; border: 2px solid #4e515b; border-radius: 0.48rem; }
+.nav-button[aria-pressed="true"] { background: #28213a; border-color: #a491d1; color: #f0e7ff; }
+.nav-button:focus-visible, .retry:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+@media (max-height: 420px) {
+  .app { gap: 0.3rem; padding: 8px; }
+  .hint { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="header">
+      <div class="heading-group">
+        <h1 id="view-title">Today</h1>
+        <p id="subtitle" class="subtitle">Liturgical calendar · US</p>
+      </div>
+      <span id="offline-status" class="offline-status" role="status"></span>
+    </header>
+    <main id="content" class="content" aria-labelledby="view-title" aria-busy="true" tabindex="0">
+      <p class="message">Loading calendar…</p>
+    </main>
+    <footer>
+      <p class="hint" id="hint" aria-hidden="true">← → Select view · Enter</p>
+      <nav class="navigation" aria-label="Calendar views">
+        <button type="button" data-screen="today" aria-pressed="true" class="nav-button">Today</button>
+        <button type="button" data-screen="upcoming" aria-pressed="false" class="nav-button">Upcoming</button>
+        <button type="button" data-screen="week" aria-pressed="false" class="nav-button">This week</button>
+      </nav>
+    </footer>
+  </div>
+  <script type="application/json" id="calendar-release">{"years":[2026,2027,2028,2029,2030],"data":{"2026":"./runtime/2026.f66f939657ef173b.json","2027":"./runtime/2027.dc4ec903eed870f2.json","2028":"./runtime/2028.fdc411928c0a5c17.json","2029":"./runtime/2029.813d291273a3ee62.json","2030":"./runtime/2030.2691841c550122b6.json"},"lists":"./runtime/lists.936ecc3c3beb5f1f.js","offline":"./runtime/offline.952c78c35f00d4f3.js","version":"191b954bda50292a"}</script>
+  <script type="module">// Browser-safe civil dates. Runtime today uses LOCAL date fields.
+// UTC is used only as integer civil-date arithmetic, never as the device timezone.
+const pad = n => String(n).padStart(2, '0');
+function localToday(now = new Date()) {
+  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+}
+function civil(y, m, d) {
+  return `${String(y).padStart(4, '0')}-${pad(m)}-${pad(d)}`;
+}
+function fromCivil(date) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`Invalid date: ${date}`);
+  const [y,m,d] = date.split('-').map(Number);
+  const result = new Date(0);
+  result.setUTCFullYear(y, m-1, d);
+  result.setUTCHours(0,0,0,0);
+  if (toCivil(result) !== date) throw new Error(`Invalid date: ${date}`);
+  return result;
+}
+const toCivil = d => civil(d.getUTCFullYear(), d.getUTCMonth()+1, d.getUTCDate());
+function addDays(date, n) {
+  const d = fromCivil(date);
+  d.setUTCDate(d.getUTCDate() + n);
+  return toCivil(d);
+}
+const dayOfWeek = date => fromCivil(date).getUTCDay();
+const daysBetween = (a,b) => (fromCivil(b) - fromCivil(a)) / 86400000;
+const sundayOnOrAfter = date => addDays(date, (7-dayOfWeek(date)) % 7);
+const sundayOnOrBefore = date => addDays(date, -dayOfWeek(date));
+const formatterCache=new Map();
+function formatCivil(date, options = {weekday:'long', month:'long', day:'numeric'}) {
+  const key=JSON.stringify(options);
+  if(!formatterCache.has(key))formatterCache.set(key,new Intl.DateTimeFormat('en-US',{...options,timeZone:'UTC'}));
+  return formatterCache.get(key).format(fromCivil(date));
+}
+
+// Compact calendar storage. Dates are implicit contiguous civil days.
+const PACK_RANKS=['Solemnity','Feast','Memorial','Optional Memorial','Weekday'];
+const PACK_SEASONS=['Advent','Christmas','Ordinary Time','Lent','Paschal Triduum','Easter'];
+const PACK_COLORS=['White','Red','Green','Violet','Rose','Black'];
+function validatePacked(data,year){
+  const count=daysBetween(year+'-01-01',(year+1)+'-01-01');
+  if(data?.v!==1||data.y!==year||!Array.isArray(data.t)||!Array.isArray(data.d)||data.d.length!==count)
+    throw new Error('Invalid packed calendar '+year);
+  return data;
+}
+function decodeDay(data,date){
+  const offset=daysBetween(data.y+'-01-01',date);
+  if(offset<0||offset>=data.d.length)return null;
+  const row=data.d[offset];
+  if(!Array.isArray(row)||row.length<5||row.length>6)throw new Error('Invalid calendar entry '+date);
+  const [title,rank,season,color,flags,note='']=row;
+  const celebration=data.t[title];
+  if(!Number.isInteger(title)||title<0||typeof celebration!=='string'||!celebration||
+     !Number.isInteger(rank)||!PACK_RANKS[rank]||!Number.isInteger(season)||!PACK_SEASONS[season]||
+     !Number.isInteger(color)||!PACK_COLORS[color]||!Number.isInteger(flags)||flags<0||flags>7||
+     (flags&6)===6||typeof note!=='string')throw new Error('Invalid calendar entry '+date);
+  return {date,celebration,rank:PACK_RANKS[rank],season:PACK_SEASONS[season],color:PACK_COLORS[color],
+    isHolyDayOfObligation:!!(flags&1),fastAndAbstinence:!!(flags&2),abstinenceOnly:!!(flags&4),note};
+}
+function createCalendarStore(release,{fetcher=fetch,shouldSeed=()=>false,onResponse=()=>{}}={}){
+  const pending=new Map();
+  async function loadYear(year){
+    const path=release.data[year];
+    if(!path)return null;
+    if(!pending.has(year)){
+      const load=(async()=>{
+        const response=await fetcher(path);
+        if(!response.ok)throw new Error('HTTP '+response.status+' for '+path);
+        // Clone only before taking the JSON body. Cache the already downloaded
+        // bytes after first render rather than competing for another download.
+        const backup=shouldSeed()?response.clone():null;
+        const data=validatePacked(await response.json(),year);
+        if(backup)onResponse(path,backup);
+        return data;
+      })();
+      pending.set(year,load);
+      load.catch(()=>{if(pending.get(year)===load)pending.delete(year);});
+    }
+    return pending.get(year);
+  }
+  return {loadYear,async getDay(date){const data=await loadYear(+date.slice(0,4));return data?decodeDay(data,date):null;},reset(){pending.clear();}};
+}
+
+// No perpetual rAF or animation loop. A discrete press is immediate;
+// auto-repeat can commit at most once per 30 Hz panel interval.
+const REPEAT_INTERVAL_MS=1000/30;
+function createRepeatGate(now=()=>performance.now()){
+  let last=-Infinity;
+  return {
+    allow(repeat=false){
+      const time=now();
+      if(repeat&&time-last<REPEAT_INTERVAL_MS)return false;
+      last=time;return true;
+    },
+    reset(){last=-Infinity;}
+  };
+}
+
+
+const screens=['today','upcoming','week'];
+const names={today:'Today',upcoming:'Upcoming',week:'This week'};
+const colors={White:'#ffffff',Red:'#ff666f',Green:'#58df92',Violet:'#bc9bff',Rose:'#ff9dc4',Black:'#000000'};
+const preferenceKey='catholic-liturgical-calendar:screen:v1';
+const content=document.getElementById('content');
+const title=document.getElementById('view-title');
+const subtitle=document.getElementById('subtitle');
+const status=document.getElementById('offline-status');
+const hint=document.getElementById('hint');
+const buttons=[...document.querySelectorAll('[data-screen]')];
+const release=JSON.parse(document.getElementById('calendar-release').textContent);
+const seeds=new Map();
+const repeatGate=createRepeatGate();
+const store=createCalendarStore(release,{
+  shouldSeed:()=> !offlineStarted&&'serviceWorker' in navigator&&!navigator.serviceWorker.controller,
+  onResponse(path,response){if(!seeds.has(path))seeds.set(path,response);}
+});
+let screen='today', today=localToday(), revision=0;
+let historyDepth=0;
+let offlineStarted=false;
+
+function el(tag,className,text) {
+  const node=document.createElement(tag);
+  if(className) node.className=className;
+  if(text!==undefined) node.textContent=text;
+  return node;
+}
+function readScreen(){
+  try { const stored=localStorage.getItem(preferenceKey); return screens.includes(stored)?stored:'today'; } catch { return 'today'; }
+}
+function writeScreen(value){try{localStorage.setItem(preferenceKey,value);}catch{/* storage optional */}}
+function format(date,options){return formatCivil(date,options);}
+const shortDate=date=>format(date,{month:'short',day:'numeric'});
+const longDate=date=>format(date,{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+function rankLabel(day){
+  if(day.rank!=='Weekday') return day.rank;
+  if(dayOfWeek(day.date)===0) return 'Sunday observance';
+  if(day.season==='Paschal Triduum') return 'Triduum observance';
+  if(day.celebration==='Ash Wednesday'||day.celebration.startsWith('All Souls')) return 'Special observance';
+  return 'Weekday';
+}
+function flags(day){
+  const result=[];
+  if(day.isHolyDayOfObligation) result.push(['duty','Mass obligation']);
+  if(day.fastAndAbstinence) result.push(['penance','Fast and abstain from meat']);
+  else if(day.abstinenceOnly) result.push(['penance','Abstain from meat']);
+  return result;
+}
+function showMessage(text,withRetry=false){
+  content.replaceChildren(el('p','message',text));
+  if(withRetry){
+    const retry=el('button','retry','Retry');
+    retry.type='button';
+    retry.addEventListener('click',()=>{store.reset();render();});
+    content.append(retry);
+  }
+}
+function renderToday(day){
+  const card=el('article','today-card');
+  card.append(el('p','today-date',longDate(day.date)),el('h2','celebration',day.celebration),el('p','rank',rankLabel(day)));
+  const details=el('div','details'), season=el('div'), color=el('div'), value=el('p','detail-value');
+  season.append(el('span','detail-label','Season'),el('p','detail-value',day.season));
+  color.append(el('span','detail-label','Liturgical color'));
+  const dot=el('span','swatch'); dot.style.backgroundColor=colors[day.color]; dot.setAttribute('aria-hidden','true');
+  value.append(dot,document.createTextNode(day.color)); color.append(value); details.append(season,color); card.append(details);
+  const labels=flags(day);
+  if(labels.length){
+    const box=el('div','badges');
+    for(const [kind,label] of labels) box.append(el('p',`badge ${kind}`,label));
+    card.append(box);
+  }
+  if(day.note) card.append(el('p','note',day.note));
+  content.replaceChildren(card);
+}
+// Load the list module only on the first visit to an actual list view.
+let listsPromise;
+function listModule(){
+  if(!listsPromise)listsPromise=import(release.lists).catch(error=>{listsPromise=null;throw error;});
+  return listsPromise;
+}
+async function render(){
+  const request=++revision, view=screen, date=today;
+  title.textContent=names[view];
+  subtitle.textContent=view==='today'?'Liturgical calendar · US':view==='upcoming'?'Next 7 notable days':'Sunday – Saturday';
+  buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.screen===view)));
+  content.setAttribute('aria-busy','true');
+  showMessage('Loading calendar…');
+  try{
+    if(!release.years.includes(+date.slice(0,4))){
+      showMessage('Calendar data covers '+release.years[0]+'–'+release.years.at(-1)+'. Rebuild and redeploy.',true);
+      return;
+    }
+    if(view==='today'){
+      const day=await store.getDay(date);
+      if(request!==revision)return;
+      if(day)renderToday(day);else showMessage('Calendar date unavailable. Connect to the internet and retry.',true);
+    }else{
+      const {buildList}=await listModule();
+      if(request!==revision)return;
+      const fragment=await buildList(view,date,store,release,{el,shortDate,format,rankLabel,flags,addDays,dayOfWeek,daysBetween,decodeDay});
+      if(request===revision)content.replaceChildren(fragment);
+    }
+  }catch(error){
+    console.error('Calendar load failed:',error);
+    if(request===revision)showMessage('Calendar unavailable. Reconnect and retry. Do not assume there is no obligation.',true);
+  }finally{
+    if(request===revision){
+      // All writes are committed together; no forced layout read in render.
+      content.setAttribute('aria-busy','false');content.scrollTop=0;
+      performance.mark?.('calendar-content-ready');
+      deferOffline();
+    }
+  }
+}
+function select(value,record=true){
+  if(!screens.includes(value))return;
+  const changed=value!==screen;
+  screen=value;
+  writeScreen(screen);
+  if(changed&&record){
+    // Meta limits history to five entries; avoid unbounded tab-stack growth.
+    if(historyDepth<4){
+      try{history.pushState({screen,depth:historyDepth+1},'');historyDepth++;}catch{/* history optional */}
+    }else{
+      try{history.replaceState({screen,depth:historyDepth},'');}catch{/* history optional */}
+    }
+  }
+  if(changed){repeatGate.reset();render();}
+}
+screen=readScreen();
+try { history.replaceState({screen,depth:0},''); } catch {/* history optional */}
+buttons.forEach(button=>button.addEventListener('click',()=>select(button.dataset.screen)));
+window.addEventListener('popstate',event=>{
+  historyDepth=Number.isInteger(event.state?.depth)?event.state.depth:0;
+  const destination=screens.includes(event.state?.screen)?event.state.screen:'today';
+  select(destination,false);
+  buttons.find(b=>b.dataset.screen===screen)?.focus({preventScroll:true});
+});
+document.addEventListener('keydown',event=>{
+  if(event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+  const active=document.activeElement;
+  const navIndex=buttons.indexOf(active);
+  if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
+    // Three controls in a horizontal row; explicit focus moves also support the simulator.
+    if(active?.classList.contains('retry'))return;
+    event.preventDefault();
+    if(!repeatGate.allow(event.repeat))return;
+    const current=navIndex>=0?navIndex:screens.indexOf(screen);
+    const next=Math.max(0,Math.min(buttons.length-1,current+(event.key==='ArrowRight'?1:-1)));
+    if(buttons[next]!==active)buttons[next].focus({preventScroll:true});
+  }else if(event.key==='ArrowUp'||event.key==='ArrowDown'){
+    if(active?.classList.contains('retry')||content.querySelector('.retry')&&navIndex>=0){
+      event.preventDefault();
+      if(!repeatGate.allow(event.repeat))return;
+      (event.key==='ArrowUp'?content.querySelector('.retry'):buttons.find(b=>b.dataset.screen===screen))?.focus({preventScroll:true});
+      return;
+    }
+    event.preventDefault();
+    if(!repeatGate.allow(event.repeat))return;
+    // Read both geometry values once, then perform one instant scroll write.
+    const height=content.clientHeight, fullHeight=content.scrollHeight;
+    if(fullHeight>height)content.scrollBy({top:(event.key==='ArrowDown'?1:-1)*Math.max(70,height*0.68),behavior:'instant'});
+  }else if(event.key==='Enter'&&active instanceof HTMLButtonElement){
+    // The simulator dispatches key events without native activation; suppress native action.
+    event.preventDefault();
+    if(!event.repeat)active.click();
+  }else if(event.key==='Escape'&&historyDepth>0){
+    event.preventDefault();history.back();
+  }
+});
+buttons.find(b=>b.dataset.screen===screen)?.focus({preventScroll:true});
+
+function refreshDate(){
+  const current=localToday();
+  if(current!==today){today=current;render();}
+}
+let timer;
+function scheduleDateCheck(){
+  clearTimeout(timer);
+  if(document.visibilityState!=='visible')return;
+  timer=setTimeout(()=>{refreshDate();scheduleDateCheck();},30000);
+}
+document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='visible')refreshDate();
+  scheduleDateCheck();
+});
+window.addEventListener('focus',refreshDate);
+window.addEventListener('pageshow',refreshDate);
+scheduleDateCheck();
+
+function deferOffline(){
+  if(offlineStarted)return;
+  offlineStarted=true;
+  // Give the initial meaningful DOM a paint opportunity before optional networking.
+  const run=()=>{
+    const start=()=>import(release.offline).then(module=>module.setupOffline(release,seeds,status)).catch(error=>{
+      seeds.clear();status.textContent='Offline unavailable';console.warn('Offline setup failed:',error);
+    });
+    if(typeof requestIdleCallback==='function')requestIdleCallback(start,{timeout:2000});else setTimeout(start,0);
+  };
+  setTimeout(run,100);
+}
+hint.textContent='← → Choose view · Enter · ↑ ↓ Scroll';
+render();
+</script>
+  <noscript>This liturgical calendar requires JavaScript.</noscript>
+</body>
+</html>
